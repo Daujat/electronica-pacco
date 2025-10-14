@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "133953173361",
+    "project_id": "inventory-mgmt-app",
+    "storage_bucket": "inventory-mgmt-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133953173361:android:bfcddd3a511322aba8e8d0",
+        "android_client_info": {
+          "package_name": "com.example.wa_inventory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5N2_gNFrHuNRoY4PBvSakbuOLaXlc5c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133953173361:android:68a1b16ffd6eca54a8e8d0",
+        "android_client_info": {
+          "package_name": "com.example.wa_inventory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5N2_gNFrHuNRoY4PBvSakbuOLaXlc5c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
